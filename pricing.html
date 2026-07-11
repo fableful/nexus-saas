@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pricing — NEXUS | Free Starter, Pro from $29, Enterprise</title>
+  <meta name="description" content="Simple, transparent pricing. Start free, upgrade to Pro at $29/user/mo (20% off yearly), or talk to sales about Enterprise with SSO and SLA. 14-day free trial.">
+  <meta property="og:title" content="NEXUS Pricing — Simple, transparent, no surprises">
+  <meta property="og:description" content="Free Starter plan, Pro at $29/user/mo, custom Enterprise. 14-day free trial, no credit card.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/10-hero-bg.svg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='42' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body data-page="pricing">
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader-word"><span>N</span><span>E</span><span>X</span><span>U</span><span>S</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <div class="loader-count">0%</div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <p class="section-tag" style="justify-content:center">Pricing</p>
+      <h1 class="h-page">
+        <span class="reveal-line"><span>Simple, transparent</span></span>
+        <span class="reveal-line"><span class="serif-accent gradient-text">pricing.</span></span>
+      </h1>
+      <p class="lead" style="margin:1.75rem auto 0" data-reveal>Start free. Scale when you're ready. Cancel anytime — your data leaves with you.</p>
+      <div style="margin-top:2.5rem;display:flex;flex-direction:column;align-items:center;gap:.8rem" data-reveal data-reveal-delay="0.15">
+        <div class="price-toggle" role="group" aria-label="Billing period">
+          <button data-billing="monthly" class="active">Monthly</button>
+          <button data-billing="yearly">Yearly</button>
+        </div>
+        <span class="toggle-note">Save 20% with yearly billing</span>
+      </div>
+    </section>
+
+    <!-- PLANS -->
+    <section class="section-tight">
+      <div class="container-wide price-grid" data-reveal-group>
+        <div class="price-card">
+          <div class="plan-name">Starter</div>
+          <div class="plan-for">For personal projects &amp; explorers</div>
+          <div class="price-value"><span class="amount">$0</span><span class="period">/mo, forever</span></div>
+          <ul class="price-feats">
+            <li>1 user</li>
+            <li>3 projects</li>
+            <li>10K events / month</li>
+            <li>7-day data retention</li>
+            <li>Core dashboards &amp; charts</li>
+            <li>Community support</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="contact.html">Start for free</a>
+        </div>
+        <div class="price-card featured">
+          <span class="popular-badge">Most popular</span>
+          <div class="plan-name">Pro</div>
+          <div class="plan-for">For growing teams</div>
+          <div class="price-value">
+            <span class="amount" data-monthly="$29" data-yearly="$23">$29</span>
+            <span class="period">/user/mo</span>
+          </div>
+          <ul class="price-feats">
+            <li>Unlimited users &amp; projects</li>
+            <li>1M events / month included</li>
+            <li>Unlimited data retention</li>
+            <li>Nexus AI: chat, digests, anomaly alerts</li>
+            <li>Automation workflows</li>
+            <li>All 50+ integrations</li>
+            <li>Embedded analytics</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="btn btn-primary btn-block" href="contact.html">Try Pro free →</a>
+        </div>
+        <div class="price-card">
+          <div class="plan-name">Enterprise</div>
+          <div class="plan-for">For scale, security &amp; procurement</div>
+          <div class="price-value"><span class="amount">Custom</span></div>
+          <ul class="price-feats">
+            <li>Everything in Pro</li>
+            <li>SAML SSO &amp; SCIM</li>
+            <li>99.99% uptime SLA</li>
+            <li>Customer-managed keys, residency</li>
+            <li>Audit logs &amp; DPA</li>
+            <li>Dedicated CSM &amp; onboarding</li>
+            <li>Custom contracts &amp; invoicing</li>
+          </ul>
+          <a class="btn btn-outline btn-block" href="contact.html">Contact sales</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section class="section">
+      <div class="container-wide">
+        <div class="section-header center">
+          <p class="section-tag">Compare plans</p>
+          <h2 class="h-section">Every feature, <span class="serif-accent gradient-text">side by side.</span></h2>
+        </div>
+        <div class="table-wrap" data-reveal>
+          <table class="cmp-table">
+            <thead>
+              <tr><th scope="col">Feature</th><th scope="col">Starter</th><th scope="col" class="hl">Pro</th><th scope="col">Enterprise</th></tr>
+            </thead>
+            <tbody>
+              <tr class="section-row"><td colspan="4">Usage</td></tr>
+              <tr><td>Users</td><td>1</td><td class="yes">Unlimited</td><td class="yes">Unlimited</td></tr>
+              <tr><td>Projects</td><td>3</td><td class="yes">Unlimited</td><td class="yes">Unlimited</td></tr>
+              <tr><td>Events / month</td><td>10K</td><td>1M included</td><td>Custom volume</td></tr>
+              <tr><td>Data retention</td><td>7 days</td><td class="yes">Unlimited</td><td class="yes">Unlimited</td></tr>
+              <tr><td>API rate limit</td><td>60 req/min</td><td>600 req/min</td><td>Custom</td></tr>
+              <tr class="section-row"><td colspan="4">Analytics</td></tr>
+              <tr><td>Dashboards &amp; charts</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Funnels &amp; cohorts</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Retention analysis</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Anomaly detection</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Warehouse-native mode</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr class="section-row"><td colspan="4">Nexus AI</td></tr>
+              <tr><td>AI chat with cited answers</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>AI digests &amp; alerts</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>AI dashboard generation</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Region-pinned inference</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+              <tr class="section-row"><td colspan="4">Automation</td></tr>
+              <tr><td>Workflows</td><td class="no">—</td><td>100 runs/day</td><td>Custom</td></tr>
+              <tr><td>AI workflow steps</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Webhooks</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr class="section-row"><td colspan="4">Collaboration</td></tr>
+              <tr><td>Multiplayer editing</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Comments &amp; tasks</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Public share links</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>Embedded analytics</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr class="section-row"><td colspan="4">Security &amp; support</td></tr>
+              <tr><td>2FA</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+              <tr><td>SAML SSO &amp; SCIM</td><td class="no">—</td><td class="no">—</td><td class="yes">✓</td></tr>
+              <tr><td>Audit logs</td><td class="no">—</td><td>30 days</td><td class="yes">Unlimited + export</td></tr>
+              <tr><td>Data residency (EU/US)</td><td class="no">—</td><td class="yes">✓</td><td class="yes">✓ + CMK</td></tr>
+              <tr><td>Uptime SLA</td><td class="no">—</td><td class="no">—</td><td class="yes">99.99%</td></tr>
+              <tr><td>Support</td><td>Community</td><td>Priority email &amp; chat</td><td>Dedicated CSM, 24/7</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADD-ONS -->
+    <section class="section">
+      <div class="container-wide">
+        <div class="section-header">
+          <p class="section-tag">Add-ons</p>
+          <h2 class="h-section">Extend when <span class="serif-accent gradient-text">you need to.</span></h2>
+        </div>
+        <div class="grid-4" data-reveal-group>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">⇪</div>
+            <h3>Extra events</h3>
+            <p>$10 per additional 100K events/month. Volume discounts kick in automatically past 10M.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">◫</div>
+            <h3>White-label</h3>
+            <p>Your logo, colors, and domain on embedded dashboards. $199/mo per workspace.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">🌐</div>
+            <h3>Custom domain</h3>
+            <p>Serve shared dashboards from insights.yourcompany.com. $49/mo.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">☎</div>
+            <h3>Priority support+</h3>
+            <p>1-hour response target, quarterly reviews, and a named support engineer. $499/mo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENTERPRISE CTA -->
+    <section class="section-tight">
+      <div class="container-wide">
+        <div class="card" style="padding:4rem 3rem;text-align:center;background:radial-gradient(ellipse at 50% 120%,rgba(139,92,246,.2),transparent 65%),var(--bg-secondary)" data-reveal>
+          <p class="section-tag" style="justify-content:center">Enterprise</p>
+          <h2 class="h-sub">Rolling out to 200+ seats, or need procurement paperwork?</h2>
+          <p class="body-muted" style="margin:1.25rem auto 2rem;max-width:520px">We'll handle security review, custom terms, migration from your current stack, and onboarding for every team. Typical enterprise rollout: 3 weeks.</p>
+          <a class="btn btn-primary btn-lg" href="contact.html" data-magnetic="0.3">Talk to sales →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING FAQ -->
+    <section class="section">
+      <div class="container-narrow">
+        <div class="section-header center">
+          <p class="section-tag">FAQ</p>
+          <h2 class="h-section">Pricing <span class="serif-accent gradient-text">questions.</span></h2>
+        </div>
+        <div class="accordion">
+          <div class="acc-item">
+            <button class="acc-trigger">How does the 14-day trial work?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>Every new workspace gets full Pro features for 14 days, no credit card required. When the trial ends you keep all your data and drop to Starter unless you upgrade.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger">What happens if I go over my event limit?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>We never silently bill overages. You get a warning at 80%, and past 100% we keep ingesting for 72 hours while you decide: add an event pack, upgrade, or let excess events drop.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger">Is yearly billing really 20% cheaper?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>Yes — Pro drops from $29 to $23.20 per user per month when billed annually (we show $23 in the toggle; the cent lives in the invoice). You can switch periods at any renewal.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger">Do viewers count as paid users?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>No. Read-only viewers are free and unlimited on Pro and Enterprise. You only pay for members who can build dashboards, edit workflows, or query with AI.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger">Can I pay by invoice?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>Enterprise plans support annual invoicing with NET-30 terms, POs, and procurement portals. Pro is card-only (Visa, Mastercard, Amex) to keep the price low.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger">Do you offer startup or nonprofit discounts?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>Startups under $5M raised get 50% off Pro for the first year. Registered nonprofits and educational institutions get 40% off, always. Apply from the billing page.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger">What's your refund policy?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>Monthly plans can be cancelled anytime and end at the period close. Annual plans have a 30-day full-refund window. If we badly miss our SLA on Enterprise, credits are automatic.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger">Can I self-host NEXUS?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>Not today. We offer single-tenant cloud deployments and customer-managed keys on Enterprise, which satisfies most security teams' requirements without the operational burden.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger">How do seats work mid-cycle?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>Adding a member prorates from the day they join. Removing one credits the remainder to your next invoice. No emails to support, ever — it's all in the billing page.</p></div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-trigger">What happens to my data if I cancel?<span class="acc-icon" aria-hidden="true">+</span></button>
+            <div class="acc-body"><p>You have 30 days of read access to export everything: raw events, metric definitions, dashboard configs, and workflow specs. After 90 days data is permanently deleted.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section mega-cta">
+      <div class="container-narrow">
+        <h2 class="h-page">Start free. <span class="serif-accent gradient-text">Grow fearless.</span></h2>
+        <div class="hero-cta-row">
+          <a class="btn btn-primary btn-lg" href="contact.html" data-magnetic="0.3">Start free trial →</a>
+        </div>
+        <p class="cta-note">No credit card required · 14-day trial · Cancel anytime</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

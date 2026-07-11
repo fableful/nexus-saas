@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentation — NEXUS | Getting Started, API Reference &amp; SDKs</title>
+  <meta name="description" content="NEXUS developer documentation: install the SDK, track your first event, deploy a dashboard, and explore the REST &amp; GraphQL APIs with examples in curl, JavaScript and Python.">
+  <meta property="og:title" content="NEXUS Docs — Ship your first dashboard in 15 minutes">
+  <meta property="og:description" content="Getting started guide, API reference, SDKs and examples for the NEXUS platform.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/06-code-editor.svg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='42' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body data-page="docs">
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader-word"><span>N</span><span>E</span><span>X</span><span>U</span><span>S</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <div class="loader-count">0%</div>
+  </div>
+
+  <main id="main">
+    <div class="docs-layout">
+
+      <!-- SIDEBAR -->
+      <aside class="docs-side" aria-label="Documentation navigation">
+        <div>
+          <h5>Getting started</h5>
+          <ul>
+            <li><a href="#introduction" class="active">Introduction</a></li>
+            <li><a href="#installation">Installation</a></li>
+            <li><a href="#quickstart">Quick start</a></li>
+            <li><a href="#first-call">Your first API call</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Concepts</h5>
+          <ul>
+            <li><a href="#next">Events &amp; schemas</a></li>
+            <li><a href="#next">Metric layer</a></li>
+            <li><a href="#next">Workspaces</a></li>
+            <li><a href="#next">Workflows</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5 id="api">API reference</h5>
+          <ul>
+            <li><a href="#first-call">REST API</a></li>
+            <li><a href="#first-call">GraphQL</a></li>
+            <li><a href="#next">Webhooks</a></li>
+            <li><a href="#next">Rate limits</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>SDKs</h5>
+          <ul>
+            <li><a href="#installation">TypeScript</a></li>
+            <li><a href="#first-call">Python</a></li>
+            <li><a href="#next">Go</a></li>
+            <li><a href="#next">Ruby</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Guides</h5>
+          <ul>
+            <li><a href="#next">Embedded analytics</a></li>
+            <li><a href="#next">Warehouse-native mode</a></li>
+            <li><a href="#next">Migrating from Mixpanel</a></li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- CONTENT -->
+      <article class="docs-content">
+        <div class="docs-search" role="search">
+          <span aria-hidden="true">⌕</span> Search documentation… <kbd>⌘K</kbd>
+        </div>
+
+        <p class="section-tag">Getting started</p>
+        <h1 class="h-sub" id="introduction">Ship your first dashboard in 15 minutes</h1>
+        <p style="margin-top:1rem">NEXUS ingests events from your app, models them through a shared metric layer, and serves real-time dashboards, AI answers, and automations on top. This guide takes you from zero to a live dashboard.</p>
+        <p>You'll need a NEXUS account (the free Starter plan works) and Node 18+ or Python 3.10+. Every code sample below is copy-paste runnable.</p>
+
+        <h2 id="installation">Installation</h2>
+        <p>Install the SDK with your package manager of choice:</p>
+        <div class="code-block">
+          <div class="code-head"><span>terminal</span><button class="copy-btn" type="button">Copy</button></div>
+          <pre><code><span class="tok-c"># npm</span>
+npm install @nexus/sdk
+
+<span class="tok-c"># pnpm</span>
+pnpm add @nexus/sdk
+
+<span class="tok-c"># python</span>
+pip install nexus-analytics</code></pre>
+        </div>
+        <p>Then grab an API key from <strong>Settings → API keys</strong> in your workspace and export it:</p>
+        <div class="code-block">
+          <div class="code-head"><span>terminal</span><button class="copy-btn" type="button">Copy</button></div>
+          <pre><code>export NEXUS_API_KEY=<span class="tok-s">"nx_live_…"</span></code></pre>
+        </div>
+
+        <h2 id="quickstart">Quick start</h2>
+        <ol class="steps-list">
+          <li><strong>Create a project.</strong> In the dashboard, hit <em>New project</em> and pick the SaaS template — it seeds sensible default metrics like MRR, activation, and retention.</li>
+          <li><strong>Initialize the client.</strong> One constructor, one env var. Region defaults to <code>us-east-1</code>; EU workspaces should pass <code>eu-west-1</code>.</li>
+          <li><strong>Track an event.</strong> Events are typed against your schema, so typos fail in your editor instead of production.</li>
+          <li><strong>Define a metric.</strong> Metrics live in code or the UI — either way they're versioned and reused by every chart and AI answer.</li>
+          <li><strong>Deploy your dashboard.</strong> <code>npx nexus deploy</code> validates the schema, compiles dashboards, and pushes to all regions in about a second.</li>
+        </ol>
+        <div class="code-block">
+          <div class="code-head"><span>track-events.ts</span><button class="copy-btn" type="button">Copy</button></div>
+          <pre><code><span class="tok-k">import</span> { Nexus } <span class="tok-k">from</span> <span class="tok-s">'@nexus/sdk'</span>;
+
+<span class="tok-k">const</span> <span class="tok-n">nexus</span> = <span class="tok-k">new</span> <span class="tok-f">Nexus</span>({
+  <span class="tok-p">apiKey</span>: process.env.<span class="tok-n">NEXUS_API_KEY</span>,
+  <span class="tok-p">region</span>: <span class="tok-s">'eu-west-1'</span>,
+});
+
+<span class="tok-c">// Typed against your schema — autocompletes in your editor</span>
+<span class="tok-k">await</span> nexus.<span class="tok-f">track</span>(<span class="tok-s">'signup_completed'</span>, {
+  <span class="tok-p">userId</span>: user.id,
+  <span class="tok-p">plan</span>: <span class="tok-s">'pro'</span>,
+  <span class="tok-p">source</span>: <span class="tok-s">'landing_hero'</span>,
+});</code></pre>
+        </div>
+
+        <h2 id="first-call">Your first API call</h2>
+        <p>Query any metric over REST. The same query works in GraphQL if you prefer a single round-trip for many metrics.</p>
+        <div class="code-block" data-tabs>
+          <div class="code-tabs" role="tablist">
+            <button data-tab="curl" class="active" role="tab">curl</button>
+            <button data-tab="js" role="tab">JavaScript</button>
+            <button data-tab="py" role="tab">Python</button>
+          </div>
+          <div class="tab-panel active" data-panel="curl">
+            <pre><code>curl https://api.nexus.io/v1/metrics/mrr \
+  -H <span class="tok-s">"Authorization: Bearer $NEXUS_API_KEY"</span> \
+  -d <span class="tok-s">'{ "range": "last_12_months", "granularity": "month" }'</span></code></pre>
+          </div>
+          <div class="tab-panel" data-panel="js">
+            <pre><code><span class="tok-k">const</span> <span class="tok-n">mrr</span> = <span class="tok-k">await</span> nexus.metrics.<span class="tok-f">query</span>(<span class="tok-s">'mrr'</span>, {
+  <span class="tok-p">range</span>: <span class="tok-s">'last_12_months'</span>,
+  <span class="tok-p">granularity</span>: <span class="tok-s">'month'</span>,
+});
+console.<span class="tok-f">log</span>(mrr.series);</code></pre>
+          </div>
+          <div class="tab-panel" data-panel="py">
+            <pre><code><span class="tok-k">from</span> nexus <span class="tok-k">import</span> Nexus
+
+client = <span class="tok-f">Nexus</span>()  <span class="tok-c"># reads NEXUS_API_KEY from env</span>
+mrr = client.metrics.<span class="tok-f">query</span>(
+    <span class="tok-s">"mrr"</span>,
+    range=<span class="tok-s">"last_12_months"</span>,
+    granularity=<span class="tok-s">"month"</span>,
+)
+<span class="tok-f">print</span>(mrr.series)</code></pre>
+          </div>
+          <div class="code-head" style="border-top:1px solid var(--border);border-bottom:none"><span>response · 200 OK · 42ms</span><button class="copy-btn" type="button">Copy</button></div>
+        </div>
+        <p>Responses include the metric definition version that produced them, so numbers are reproducible forever.</p>
+
+        <h2 id="next">Next steps</h2>
+        <div class="grid-2 mt-2">
+          <a class="card" href="product.html#automation" style="text-decoration:none">
+            <div class="card-icon" aria-hidden="true">⚡</div>
+            <h3>Build a workflow</h3>
+            <p>Turn an anomaly into a Slack alert in five minutes.</p>
+          </a>
+          <a class="card" href="product.html#ai" style="text-decoration:none">
+            <div class="card-icon" aria-hidden="true">✦</div>
+            <h3>Query with AI</h3>
+            <p>Ask questions in plain language, get cited answers.</p>
+          </a>
+          <a class="card" href="product.html#integrations" style="text-decoration:none">
+            <div class="card-icon" aria-hidden="true">⌘</div>
+            <h3>Connect sources</h3>
+            <p>Stripe, Segment, Snowflake and 47 more.</p>
+          </a>
+          <a class="card" href="changelog.html" style="text-decoration:none">
+            <div class="card-icon" aria-hidden="true">▲</div>
+            <h3>What's new</h3>
+            <p>Follow the changelog — we ship every Friday.</p>
+          </a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <button class="ask-ai" type="button" onclick="this.textContent='✦ Demo only — AI docs assistant';setTimeout(()=>this.innerHTML='✦ Ask AI',2200)">✦ Ask AI</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

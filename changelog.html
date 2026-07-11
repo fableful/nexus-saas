@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Changelog — NEXUS | Everything We Ship</title>
+  <meta name="description" content="Release notes for NEXUS: new features, improvements and fixes. We ship every Friday — follow along or subscribe via RSS.">
+  <meta property="og:title" content="NEXUS Changelog — Everything we ship">
+  <meta property="og:description" content="New features, improvements and fixes, every Friday.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/10-hero-bg.svg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='42' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body data-page="changelog">
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader-word"><span>N</span><span>E</span><span>X</span><span>U</span><span>S</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <div class="loader-count">0%</div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <p class="section-tag" style="justify-content:center">Changelog</p>
+      <h1 class="h-page">
+        <span class="reveal-line"><span>Everything</span></span>
+        <span class="reveal-line"><span class="serif-accent gradient-text">we ship.</span></span>
+      </h1>
+      <p class="lead" style="margin:1.75rem auto 0" data-reveal>New features, improvements, and fixes — every Friday, no exceptions.</p>
+      <div class="hero-cta-row" data-reveal data-reveal-delay="0.15">
+        <a class="btn btn-outline" href="#">⚡ Subscribe via RSS</a>
+        <a class="btn btn-outline" href="contact.html">✉ Email updates</a>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="container-narrow center">
+        <div class="filter-pills" style="justify-content:center" data-filter-group="#release-list">
+          <button class="filter-pill active" data-filter="all">All</button>
+          <button class="filter-pill" data-filter="features">Features</button>
+          <button class="filter-pill" data-filter="improvements">Improvements</button>
+          <button class="filter-pill" data-filter="fixes">Fixes</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-tight">
+      <div class="timeline" id="release-list">
+
+        <div class="tl-entry" data-category="features" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.2.1</span><span class="tl-date">July 4, 2026</span><span class="badge badge-purple">Feature</span></div>
+          <h3>AI dashboard builder goes GA</h3>
+          <p>Describe the dashboard you want — "activation funnel by plan, weekly, with EU split" — and Nexus AI drafts it with real metrics from your workspace. Every generated chart is editable and cites its definitions.</p>
+          <p>We've watched beta users go from prompt to shared exec dashboard in under four minutes. The feature respects workspace permissions end to end.</p>
+          <ul class="tl-list">
+            <li>Prompt-to-dashboard with live preview</li>
+            <li>Generated charts use your metric layer — no invented numbers</li>
+            <li>Available on Pro and Enterprise, all regions</li>
+          </ul>
+        </div>
+
+        <div class="tl-entry" data-category="improvements" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.2.0</span><span class="tl-date">June 27, 2026</span><span class="badge badge-cyan">Improvement</span></div>
+          <h3>Query engine: 2.4× faster P95</h3>
+          <p>A rewritten vectorized executor cuts P95 query latency from 610ms to 260ms across the fleet. Funnels with 8+ steps see the biggest wins.</p>
+          <ul class="tl-list">
+            <li>Vectorized filter evaluation on all event scans</li>
+            <li>Smarter partition pruning for time-range queries</li>
+            <li>Dashboard cold loads now render progressively</li>
+          </ul>
+        </div>
+
+        <div class="tl-entry" data-category="features" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.1.4</span><span class="tl-date">June 20, 2026</span><span class="badge badge-purple">Feature</span></div>
+          <h3>Workflow dry-run mode</h3>
+          <p>Test any workflow against the last 30 days of real historical data before publishing. See exactly which accounts would have triggered, which branches they'd take, and what actions would have fired.</p>
+          <ul class="tl-list">
+            <li>Replay up to 30 days of history per dry run</li>
+            <li>Per-step output inspection</li>
+            <li>Shareable dry-run reports for reviewers</li>
+          </ul>
+        </div>
+
+        <div class="tl-entry" data-category="fixes" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.1.3</span><span class="tl-date">June 13, 2026</span><span class="badge badge-green">Fix</span></div>
+          <h3>Timezone handling in scheduled digests</h3>
+          <p>Digests scheduled in half-hour offset timezones (IST, ACST) could fire 30 minutes late. Fixed, with an audit of every affected schedule — impacted workspaces were notified directly.</p>
+          <ul class="tl-list">
+            <li>Correct firing for UTC+X:30 and UTC+X:45 zones</li>
+            <li>Schedule preview now shows next 3 run times</li>
+          </ul>
+        </div>
+
+        <div class="tl-entry" data-category="features" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.1.0</span><span class="tl-date">May 30, 2026</span><span class="badge badge-purple">Feature</span></div>
+          <h3>Embedded analytics: row-level security</h3>
+          <p>Embed dashboards in your own product with per-viewer data scoping. Define a policy once — "customers see only their org's rows" — and every embedded chart enforces it at the query layer.</p>
+          <ul class="tl-list">
+            <li>JWT-signed embed tokens with custom claims</li>
+            <li>Policy simulator to preview any viewer's slice</li>
+            <li>White-label add-on: your logo, your domain</li>
+          </ul>
+        </div>
+
+        <div class="tl-entry" data-category="improvements" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.0.8</span><span class="tl-date">May 16, 2026</span><span class="badge badge-cyan">Improvement</span></div>
+          <h3>Mobile app 1.2: offline mode</h3>
+          <p>Your pinned dashboards now cache on device and refresh incrementally. Airplane mode finally answers "how are we doing?" — with a clear stale-data banner and last-sync timestamp.</p>
+          <ul class="tl-list">
+            <li>Offline cache for pinned dashboards</li>
+            <li>Push notifications for anomaly alerts</li>
+            <li>Face ID / fingerprint lock option</li>
+          </ul>
+        </div>
+
+        <div class="tl-entry" data-category="fixes" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.0.7</span><span class="tl-date">May 9, 2026</span><span class="badge badge-green">Fix</span></div>
+          <h3>CSV export encoding</h3>
+          <p>Exports containing non-Latin characters could open garbled in Excel on Windows. All CSVs now ship with a UTF-8 BOM and pass round-trip tests in Excel, Numbers, and Sheets.</p>
+          <ul class="tl-list">
+            <li>UTF-8 BOM on all CSV exports</li>
+            <li>Consistent quoting for embedded commas and newlines</li>
+          </ul>
+        </div>
+
+        <div class="tl-entry" data-category="features" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.0.5</span><span class="tl-date">April 25, 2026</span><span class="badge badge-purple">Feature</span></div>
+          <h3>GraphQL subscriptions</h3>
+          <p>Subscribe to metric changes over WebSocket and build live UIs without polling. The same subscription primitives power our own dashboards — you're on the identical hot path.</p>
+          <ul class="tl-list">
+            <li><code style="font-family:var(--font-mono);font-size:.85em">metricUpdated</code> and <code style="font-family:var(--font-mono);font-size:.85em">anomalyDetected</code> subscriptions</li>
+            <li>Automatic reconnect with replay window</li>
+            <li>TypeScript codegen for subscription payloads</li>
+          </ul>
+        </div>
+
+        <div class="tl-entry" data-category="improvements" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.0.2</span><span class="tl-date">April 11, 2026</span><span class="badge badge-cyan">Improvement</span></div>
+          <h3>Accessibility pass: charts</h3>
+          <p>Every chart type now ships with keyboard navigation, visible focus states, and a screen-reader data table fallback. Color palettes were retuned to hold 4.5:1 contrast on dark backgrounds.</p>
+          <ul class="tl-list">
+            <li>Arrow-key navigation across datapoints</li>
+            <li>SR-only table view for all visualizations</li>
+            <li>Colorblind-safe palette presets</li>
+          </ul>
+        </div>
+
+        <div class="tl-entry" data-category="features" data-reveal>
+          <div class="tl-meta"><span class="tl-version">v3.0.0</span><span class="tl-date">March 28, 2026</span><span class="badge badge-purple">Feature</span></div>
+          <h3>NEXUS 3.0 🎉</h3>
+          <p>The biggest release in company history: Nexus AI with cited answers, the automation canvas v2, and a ground-up performance rebuild. Everything you see on this site runs on 3.0.</p>
+          <ul class="tl-list">
+            <li>Nexus AI: plain-language questions, cited answers</li>
+            <li>Automation canvas v2 with AI steps</li>
+            <li>New metric layer with versioned definitions</li>
+            <li>2× faster ingestion, 60% lower dashboard TTI</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section mega-cta">
+      <div class="container-narrow">
+        <h2 class="h-page">Ship with a team that <span class="serif-accent gradient-text">ships.</span></h2>
+        <div class="hero-cta-row">
+          <a class="btn btn-primary btn-lg" href="pricing.html" data-magnetic="0.3">Start free trial →</a>
+        </div>
+        <p class="cta-note">No credit card required · 14-day trial · Cancel anytime</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

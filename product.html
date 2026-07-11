@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product — NEXUS | Analytics, AI, Automation &amp; Security in One Platform</title>
+  <meta name="description" content="Deep dive into the NEXUS platform: real-time analytics, AI chat for your data, no-code automation workflows, 50+ integrations, and enterprise security.">
+  <meta property="og:title" content="NEXUS Product — One platform. Every workflow.">
+  <meta property="og:description" content="Real-time analytics, AI insights, automation workflows, integrations and enterprise security.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/01-hero-dashboard.svg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='42' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="shared.css">
+  <style>
+    .feature-tabs{
+      position:sticky;top:var(--nav-h);z-index:700;
+      background:rgba(8,9,10,.85);
+      -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);
+      border-block:1px solid var(--border);
+      padding:.9rem 2rem;
+      display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;
+    }
+    .feature-tabs a{
+      font-size:.83rem;font-weight:500;color:var(--text-secondary);
+      padding:.5rem 1.1rem;border-radius:999px;border:1px solid transparent;
+      transition:all .25s;
+    }
+    .feature-tabs a:hover{color:var(--text-primary);border-color:var(--border-hover)}
+  </style>
+</head>
+<body data-page="product">
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader-word"><span>N</span><span>E</span><span>X</span><span>U</span><span>S</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <div class="loader-count">0%</div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <p class="section-tag" style="justify-content:center">Product</p>
+      <h1 class="h-page">
+        <span class="reveal-line"><span>One platform.</span></span>
+        <span class="reveal-line"><span class="serif-accent gradient-text">Every workflow.</span></span>
+      </h1>
+      <p class="lead" style="margin:1.75rem auto 0" data-reveal>
+        Analytics, AI, automation, and collaboration — designed as one system
+        instead of five tools taped together.
+      </p>
+      <div class="hero-cta-row" data-reveal data-reveal-delay="0.15">
+        <a class="btn btn-primary btn-lg" href="pricing.html" data-magnetic="0.3">Start free trial →</a>
+        <a class="btn btn-outline btn-lg" href="contact.html">Talk to sales</a>
+      </div>
+    </section>
+
+    <nav class="feature-tabs" aria-label="Product sections">
+      <a href="#overview">Overview</a>
+      <a href="#analytics">Analytics</a>
+      <a href="#automation">Automation</a>
+      <a href="#ai">AI</a>
+      <a href="#integrations">Integrations</a>
+      <a href="#security">Security</a>
+    </nav>
+
+    <!-- OVERVIEW -->
+    <section class="section" id="overview">
+      <div class="container-wide split">
+        <div class="split-copy" data-reveal>
+          <p class="section-tag">01 — Overview</p>
+          <h2 class="h-section">Your entire data story, <span class="serif-accent gradient-text">one canvas.</span></h2>
+          <p class="body-muted" style="margin-top:1.5rem">NEXUS unifies product analytics, revenue metrics, and operational data into a single workspace. One metric layer feeds every dashboard, every alert, and every AI answer — so the number on the exec dashboard is the number in the engineer's terminal.</p>
+          <p class="body-muted" style="margin-top:1rem">Workspaces mirror how your company actually works: teams, projects, and goals, each with their own boards and permissions, all sharing the same trusted definitions.</p>
+          <ul class="check-list">
+            <li>Unified metric layer across all sources</li>
+            <li>Team workspaces with granular permissions</li>
+            <li>Templates for SaaS, e-commerce, and marketplaces</li>
+            <li>Version history on every dashboard</li>
+            <li>Public sharing and embedded analytics</li>
+          </ul>
+        </div>
+        <div class="split-media" data-reveal>
+          <div class="glass-frame"><img src="images/01-hero-dashboard.svg" data-parallax="0.25" alt="NEXUS overview dashboard with KPI cards, revenue chart and traffic breakdown" loading="lazy" width="1600" height="1000"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANALYTICS -->
+    <section class="section" id="analytics">
+      <div class="container-wide split reverse">
+        <div class="split-media" data-reveal>
+          <div class="glass-frame"><img src="images/02-analytics-close.svg" data-parallax="0.25" alt="Detailed analytics view with MRR growth, conversion funnel and retention cohorts" loading="lazy" width="1600" height="1000"></div>
+        </div>
+        <div class="split-copy" data-reveal>
+          <p class="section-tag">02 — Analytics</p>
+          <h2 class="h-section">From raw events to <span class="serif-accent gradient-text">revenue truth.</span></h2>
+          <p class="body-muted" style="margin-top:1.5rem">Sub-second queries over billions of events. Funnels, cohorts, retention, and attribution are first-class citizens — not SQL you maintain in a wiki.</p>
+          <p class="body-muted" style="margin-top:1rem">Anomaly detection watches every metric around the clock and explains what moved, not just that something did.</p>
+          <ul class="check-list">
+            <li>Real-time ingestion — events queryable in &lt;1s</li>
+            <li>Funnels, cohorts, retention, and path analysis</li>
+            <li>Geographic and device breakdowns built in</li>
+            <li>Automatic anomaly detection with root-cause hints</li>
+            <li>Warehouse-native mode for Snowflake &amp; BigQuery</li>
+            <li>CSV, API, and reverse-ETL exports</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUTOMATION -->
+    <section class="section" id="automation">
+      <div class="container-wide split">
+        <div class="split-copy" data-reveal>
+          <p class="section-tag">03 — Automation</p>
+          <h2 class="h-section">Insights that <span class="serif-accent gradient-text">act on themselves.</span></h2>
+          <p class="body-muted" style="margin-top:1.5rem">A dashboard nobody checks is a report that never happened. NEXUS workflows turn signals into actions: alert the right person, kick off the right sequence, update the right system — automatically.</p>
+          <p class="body-muted" style="margin-top:1rem">Build visually with triggers, conditions, delays, and AI steps. Test with real historical data before you publish.</p>
+          <ul class="check-list">
+            <li>Visual builder with if/else branching and delays</li>
+            <li>Metric, anomaly, schedule, and webhook triggers</li>
+            <li>AI steps: summarize, classify, draft content</li>
+            <li>Dry-run mode against historical data</li>
+            <li>Full run history with per-step logs</li>
+          </ul>
+        </div>
+        <div class="split-media" data-reveal>
+          <div class="glass-frame"><img src="images/05-workflow-builder.svg" data-parallax="0.25" alt="Workflow builder canvas with branching churn-rescue automation" loading="lazy" width="1600" height="1000"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AI -->
+    <section class="section" id="ai">
+      <div class="container-wide split reverse">
+        <div class="split-media" data-reveal>
+          <div class="glass-frame"><img src="images/03-ai-chat.svg" data-parallax="0.25" alt="Nexus AI conversation analyzing churn by plan with a cited inline chart" loading="lazy" width="1600" height="1000"></div>
+        </div>
+        <div class="split-copy" data-reveal>
+          <p class="section-tag">04 — Nexus AI</p>
+          <h2 class="h-section">An analyst that <span class="serif-accent gradient-text">never sleeps.</span></h2>
+          <p class="body-muted" style="margin-top:1.5rem">Nexus AI is grounded in your metric layer — it answers with your definitions and shows its sources. No hallucinated numbers, no "as an AI" hedging. Ask, drill, act.</p>
+          <ul class="check-list">
+            <li>Plain-language questions across every source</li>
+            <li>Every answer cites tables, filters, and time ranges</li>
+            <li>Proactive digests: anomalies explained overnight</li>
+            <li>Draft dashboards and workflows from a prompt</li>
+            <li>Your data is never used for model training</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTEGRATIONS -->
+    <section class="section" id="integrations">
+      <div class="container-wide split">
+        <div class="split-copy" data-reveal>
+          <p class="section-tag">05 — Integrations</p>
+          <h2 class="h-section">Plays well with <span class="serif-accent gradient-text">everything.</span></h2>
+          <p class="body-muted" style="margin-top:1.5rem">50+ native integrations, two-way where it matters. Pull data in from your warehouse and billing, push insights out to Slack, CRM, and ticketing. If we don't have it, the API and webhooks do.</p>
+          <ul class="check-list">
+            <li>Warehouses: Snowflake, BigQuery, Redshift, Postgres</li>
+            <li>Billing: Stripe, Chargebee, Paddle</li>
+            <li>Comms: Slack, Teams, email, webhooks</li>
+            <li>Work: Linear, Jira, Notion, GitHub</li>
+            <li>CDP: Segment, RudderStack, Amplitude import</li>
+          </ul>
+          <a class="btn btn-outline" href="docs.html">Browse the API docs →</a>
+        </div>
+        <div class="split-media" data-reveal>
+          <div class="glass-frame"><img src="images/07-integrations.svg" data-parallax="0.25" alt="Integrations directory with Slack, GitHub, Notion, Figma, Stripe and more" loading="lazy" width="1600" height="1000"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECURITY -->
+    <section class="section" id="security">
+      <div class="container-wide split reverse">
+        <div class="split-media" data-reveal>
+          <div class="glass-frame"><img src="images/09-security-dashboard.svg" data-parallax="0.25" alt="Security and compliance dashboard with certification badges and audit log" loading="lazy" width="1600" height="1000"></div>
+        </div>
+        <div class="split-copy" data-reveal>
+          <p class="section-tag">06 — Security</p>
+          <h2 class="h-section">Secure by <span class="serif-accent gradient-text">default.</span></h2>
+          <p class="body-muted" style="margin-top:1.5rem">Security isn't a plan tier at NEXUS — it's the foundation. Every workspace gets encryption, audit logging, and 2FA. Enterprise adds the controls your compliance team dreams about.</p>
+          <ul class="check-list">
+            <li>SOC 2 Type II, ISO 27001, GDPR, HIPAA-ready</li>
+            <li>AES-256 at rest · TLS 1.3 in transit</li>
+            <li>SAML SSO, SCIM provisioning, RBAC</li>
+            <li>Immutable audit logs with export</li>
+            <li>EU / US data residency, customer-managed keys</li>
+            <li>Annual pentests and a public trust center</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPARISON -->
+    <section class="section">
+      <div class="container-wide">
+        <div class="section-header center">
+          <p class="section-tag">07 — Compare</p>
+          <h2 class="h-section">Compare with <span class="serif-accent gradient-text">alternatives.</span></h2>
+        </div>
+        <div class="table-wrap" data-reveal>
+          <table class="cmp-table">
+            <thead>
+              <tr><th scope="col">Capability</th><th scope="col" class="hl">NEXUS</th><th scope="col">Legacy BI suites</th><th scope="col">Point analytics tools</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Time to first dashboard</td><td class="yes">~15 minutes</td><td class="no">Weeks of setup</td><td>Hours</td></tr>
+              <tr><td>AI that cites your data</td><td class="yes">✓ Built in</td><td class="no">✗ Bolt-on chatbot</td><td class="no">✗ None</td></tr>
+              <tr><td>No-code automation workflows</td><td class="yes">✓ Native</td><td class="no">✗ Requires ETL team</td><td class="no">Limited alerts only</td></tr>
+              <tr><td>Real-time collaboration</td><td class="yes">✓ Multiplayer</td><td class="no">✗ Static reports</td><td>Comments only</td></tr>
+              <tr><td>Transparent pricing</td><td class="yes">✓ Public, per user</td><td class="no">✗ "Call us"</td><td class="yes">✓ Public</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO TEASER -->
+    <section class="section">
+      <div class="container-narrow center">
+        <div class="card" style="padding:4rem 3rem" data-reveal>
+          <p class="section-tag" style="justify-content:center">Interactive demo</p>
+          <h2 class="h-sub">See NEXUS with your own data — <span class="serif-accent gradient-text">no signup.</span></h2>
+          <p class="body-muted" style="margin:1.25rem auto 2rem;max-width:480px">Explore a live sandbox workspace seeded with realistic SaaS data. Break anything you like; it resets every hour.</p>
+          <a class="btn btn-primary btn-lg" href="pricing.html" data-magnetic="0.3">Launch sandbox →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section mega-cta">
+      <div class="container-narrow">
+        <h2 class="h-page">Stop stitching tools. <span class="serif-accent gradient-text">Start shipping.</span></h2>
+        <div class="hero-cta-row">
+          <a class="btn btn-primary btn-lg" href="pricing.html" data-magnetic="0.3">Start free trial →</a>
+          <a class="btn btn-outline btn-lg" href="contact.html">Talk to sales</a>
+        </div>
+        <p class="cta-note">No credit card required · 14-day trial · Cancel anytime</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

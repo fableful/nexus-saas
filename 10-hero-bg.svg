@@ -1,0 +1,52 @@
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="g1" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.4"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.3"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g3" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ec4899" stop-opacity="0.16"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+    <radialGradient id="sphere1" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#c4b5fd"/><stop offset="0.45" stop-color="#8b5cf6"/><stop offset="1" stop-color="#312e81"/></radialGradient>
+    <radialGradient id="sphere2" cx="0.35" cy="0.3" r="0.9"><stop offset="0" stop-color="#a5f3fc"/><stop offset="0.45" stop-color="#22d3ee"/><stop offset="1" stop-color="#164e63"/></radialGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/></linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="1920" height="1080" fill="#050506"/>
+  <ellipse cx="960" cy="200" rx="900" ry="500" fill="url(#g1)"/>
+  <ellipse cx="1500" cy="850" rx="700" ry="450" fill="url(#g2)"/>
+  <ellipse cx="300" cy="900" rx="600" ry="400" fill="url(#g3)"/>
+
+  <!-- spheres -->
+  <circle cx="1450" cy="280" r="130" fill="url(#sphere1)"/>
+  <ellipse cx="1408" cy="238" rx="42" ry="26" fill="#ffffff" opacity="0.25" transform="rotate(-30 1408 238)"/>
+  <circle cx="380" cy="640" r="90" fill="url(#sphere2)"/>
+  <ellipse cx="352" cy="612" rx="28" ry="17" fill="#ffffff" opacity="0.3" transform="rotate(-30 352 612)"/>
+  <circle cx="1700" cy="700" r="46" fill="url(#sphere1)" opacity="0.85"/>
+  <circle cx="220" cy="240" r="34" fill="url(#sphere2)" opacity="0.7" filter="url(#soft)"/>
+  <circle cx="1100" cy="880" r="58" fill="url(#sphere1)" opacity="0.5" filter="url(#soft)"/>
+
+  <!-- glass cube -->
+  <g transform="rotate(18 820 420)">
+    <rect x="700" y="300" width="240" height="240" rx="34" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.14"/>
+  </g>
+  <g transform="rotate(-14 1240 600)">
+    <rect x="1160" y="520" width="160" height="160" rx="26" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.1"/>
+  </g>
+  <g transform="rotate(32 520 180)">
+    <rect x="460" y="120" width="120" height="120" rx="22" fill="url(#glass)" stroke="#ffffff" stroke-opacity="0.1"/>
+  </g>
+
+  <!-- rings -->
+  <circle cx="960" cy="540" r="360" fill="none" stroke="#8b5cf6" stroke-opacity="0.12" stroke-width="1.5"/>
+  <circle cx="960" cy="540" r="520" fill="none" stroke="#22d3ee" stroke-opacity="0.07" stroke-width="1.5"/>
+  <circle cx="960" cy="540" r="700" fill="none" stroke="#8b5cf6" stroke-opacity="0.05" stroke-width="1.5"/>
+
+  <!-- particles -->
+  <g fill="#c4b5fd">
+    <circle cx="300" cy="180" r="2.5" opacity="0.8"/><circle cx="720" cy="120" r="2" opacity="0.5"/><circle cx="1180" cy="150" r="3" opacity="0.7"/>
+    <circle cx="1620" cy="120" r="2" opacity="0.5"/><circle cx="1820" cy="380" r="2.5" opacity="0.6"/><circle cx="120" cy="480" r="2" opacity="0.6"/>
+    <circle cx="620" cy="820" r="2.5" opacity="0.5"/><circle cx="900" cy="700" r="2" opacity="0.7"/><circle cx="1360" cy="960" r="2.5" opacity="0.5"/>
+    <circle cx="1580" cy="520" r="2" opacity="0.8"/><circle cx="80" cy="760" r="2.5" opacity="0.4"/><circle cx="1900" cy="820" r="2" opacity="0.5"/>
+  </g>
+  <g fill="#67e8f9">
+    <circle cx="480" cy="360" r="2" opacity="0.7"/><circle cx="1040" cy="260" r="2.5" opacity="0.5"/><circle cx="1500" cy="480" r="2" opacity="0.7"/>
+    <circle cx="820" cy="960" r="2" opacity="0.5"/><circle cx="240" cy="1000" r="2.5" opacity="0.4"/><circle cx="1750" cy="960" r="2" opacity="0.6"/>
+  </g>
+</svg>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customers — NEXUS | Trusted by 5,000+ Teams Worldwide</title>
+  <meta name="description" content="See how 5,000+ teams use NEXUS to ship insights faster: case studies, testimonials, and results — $2B tracked, 500M events/day, 99.99% uptime.">
+  <meta property="og:title" content="NEXUS Customers — Trusted by 5,000+ teams">
+  <meta property="og:description" content="Case studies and testimonials from teams shipping insights 10x faster with NEXUS.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/02-analytics-close.svg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='42' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="shared.css">
+  <style>
+    .logo-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--radius-lg);overflow:hidden}
+    .logo-grid span{
+      background:var(--bg-primary);padding:2rem 1rem;text-align:center;
+      font-family:var(--font-serif);font-style:italic;font-size:1.05rem;color:var(--text-tertiary);
+      transition:color .3s,background .3s;
+    }
+    .logo-grid span:hover{color:var(--text-primary);background:var(--bg-secondary)}
+    @media(max-width:1023px){.logo-grid{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:600px){.logo-grid{grid-template-columns:repeat(2,1fr)}}
+    .case-card{display:grid;grid-template-columns:1fr 1fr;gap:0;overflow:hidden;padding:0}
+    .case-card .case-copy{padding:3rem}
+    .case-card .case-media{min-height:320px}
+    .case-card .case-media img{width:100%;height:100%;object-fit:cover}
+    .case-metric{font-size:clamp(2.2rem,3.5vw,3.2rem);font-weight:700;letter-spacing:-.03em;background:var(--gradient-text);-webkit-background-clip:text;background-clip:text;color:transparent}
+    @media(max-width:1023px){.case-card{grid-template-columns:1fr}.case-card .case-media{order:-1;min-height:240px}}
+    .video-card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;border-radius:14px}
+    .video-card .thumb img{width:100%;height:100%;object-fit:cover}
+    .play-btn{
+      position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;
+      background:rgba(139,92,246,.9);color:#fff;border:none;font-size:1.3rem;
+      display:flex;align-items:center;justify-content:center;
+      box-shadow:0 0 40px rgba(139,92,246,.6);
+      transition:transform .3s var(--ease-out);
+    }
+    .video-card:hover .play-btn{transform:scale(1.12)}
+  </style>
+</head>
+<body data-page="customers">
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader-word"><span>N</span><span>E</span><span>X</span><span>U</span><span>S</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <div class="loader-count">0%</div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <p class="section-tag" style="justify-content:center">Customers</p>
+      <h1 class="h-page">
+        <span class="reveal-line"><span>Trusted by</span></span>
+        <span class="reveal-line"><span class="serif-accent gradient-text">5,000+ teams.</span></span>
+      </h1>
+      <p class="lead" style="margin:1.75rem auto 0" data-reveal>From two-person startups to public companies — teams choose NEXUS when the answer matters more than the tool.</p>
+    </section>
+
+    <!-- STATS -->
+    <section class="section-tight stats-band">
+      <div class="container-wide stats-grid">
+        <div data-reveal><div class="stat-num"><span data-count="2" data-prefix="$" data-suffix="B">$0B</span></div><div class="stat-label">Revenue tracked</div></div>
+        <div data-reveal data-reveal-delay="0.1"><div class="stat-num"><span data-count="500" data-suffix="M">0M</span></div><div class="stat-label">Events per day</div></div>
+        <div data-reveal data-reveal-delay="0.2"><div class="stat-num"><span data-count="99.99" data-decimals="2" data-suffix="%">0%</span></div><div class="stat-label">Uptime</div></div>
+        <div data-reveal data-reveal-delay="0.3"><div class="stat-num"><span data-count="5000" data-suffix="+">0+</span></div><div class="stat-label">Customers</div></div>
+      </div>
+    </section>
+
+    <!-- LOGO GRID -->
+    <section class="section">
+      <div class="container-wide">
+        <p class="section-tag">In good company</p>
+        <div class="logo-grid mt-2" data-reveal>
+          <span>Borealis</span><span>Cinder Labs</span><span>Fathom</span><span>Driftline</span><span>Nova Metrics</span><span>Kelp&amp;Co</span>
+          <span>Halcyon</span><span>Substrate</span><span>Peregrine</span><span>Mosaic Pay</span><span>Lumen</span><span>Vertex</span>
+          <span>Aria Labs</span><span>Northbeam</span><span>Quill</span><span>Solstice</span><span>Ember Health</span><span>Tidepool</span>
+          <span>Graphene</span><span>Meridian</span><span>Oakline</span><span>Pulseboard</span><span>Skysail</span><span>Wren</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CASE STUDIES -->
+    <section class="section">
+      <div class="container-wide">
+        <div class="section-header">
+          <p class="section-tag">Case studies</p>
+          <h2 class="h-section">Real teams, <span class="serif-accent gradient-text">real numbers.</span></h2>
+        </div>
+
+        <div style="display:grid;gap:2rem">
+          <article class="card case-card" data-reveal>
+            <div class="case-copy">
+              <span class="badge badge-purple">SaaS · Series B</span>
+              <h3 class="h-sub" style="margin-top:1.2rem">Lumen</h3>
+              <div class="case-metric">50% faster reporting</div>
+              <p class="body-muted" style="margin-top:1.2rem">Lumen's product team was spending every Monday rebuilding the same exec report across three tools. Numbers never matched, and nobody trusted the deck by Wednesday.</p>
+              <p class="body-muted" style="margin-top:.8rem">They moved their metric definitions into NEXUS's metric layer, connected Stripe and Segment, and templated the exec review. Reporting now runs itself; the team reviews instead of assembles.</p>
+              <p class="body-muted" style="margin-top:.8rem">Six months in, weekly reporting time dropped from a full day to eleven minutes, and disputes about "whose number is right" simply stopped.</p>
+              <blockquote class="serif-accent" style="font-size:1.2rem;margin:1.5rem 0;color:var(--text-primary)">"We argue about decisions now, not spreadsheets."</blockquote>
+              <p style="font-size:.85rem;color:var(--text-tertiary);margin-bottom:1.5rem">— Sarah Kim, Head of Product</p>
+              <a class="link-arrow" href="contact.html">Read case study →</a>
+            </div>
+            <div class="case-media"><img src="images/02-analytics-close.svg" alt="Lumen's revenue dashboard in NEXUS with MRR chart and funnel" loading="lazy" width="1600" height="1000"></div>
+          </article>
+
+          <article class="card case-card" data-reveal>
+            <div class="case-copy">
+              <span class="badge badge-cyan">Fintech · 400 employees</span>
+              <h3 class="h-sub" style="margin-top:1.2rem">Vertex</h3>
+              <div class="case-metric">3× faster incident response</div>
+              <p class="body-muted" style="margin-top:1.2rem">Vertex's engineers found out about metric regressions from customer tickets — hours after the fact. Observability covered servers, but not the business.</p>
+              <p class="body-muted" style="margin-top:.8rem">With NEXUS anomaly detection wired into their on-call rotation, drops in payment success rate now page the right engineer with the affected segment attached.</p>
+              <p class="body-muted" style="margin-top:.8rem">Mean time to detection fell from 4 hours to 70 minutes, and the team shipped a status-page automation on top of the same workflow engine.</p>
+              <blockquote class="serif-accent" style="font-size:1.2rem;margin:1.5rem 0;color:var(--text-primary)">"NEXUS pages us before customers tweet. That's the whole game."</blockquote>
+              <p style="font-size:.85rem;color:var(--text-tertiary);margin-bottom:1.5rem">— James Walker, Staff Engineer</p>
+              <a class="link-arrow" href="contact.html">Read case study →</a>
+            </div>
+            <div class="case-media"><img src="images/04-kanban-board.svg" alt="Vertex team board tracking incident and growth work in NEXUS" loading="lazy" width="1600" height="1000"></div>
+          </article>
+
+          <article class="card case-card" data-reveal>
+            <div class="case-copy">
+              <span class="badge badge-pink">E-commerce · Bootstrapped</span>
+              <h3 class="h-sub" style="margin-top:1.2rem">Aria Labs</h3>
+              <div class="case-metric">+18% net revenue retention</div>
+              <p class="body-muted" style="margin-top:1.2rem">Aria Labs had churn data everywhere and insight nowhere. As a bootstrapped team of nine, they couldn't hire a data analyst — so they hired Nexus AI instead.</p>
+              <p class="body-muted" style="margin-top:.8rem">An AI digest flagged that customers who skipped onboarding step three churned at 4× the rate. A NEXUS workflow now catches those users and routes them into a rescue sequence automatically.</p>
+              <p class="body-muted" style="margin-top:.8rem">Two quarters later, net revenue retention is up 18 points and the founder's Monday dashboard is a two-minute read.</p>
+              <blockquote class="serif-accent" style="font-size:1.2rem;margin:1.5rem 0;color:var(--text-primary)">"It found a churn pattern we'd missed for two quarters."</blockquote>
+              <p style="font-size:.85rem;color:var(--text-tertiary);margin-bottom:1.5rem">— Elena Rossi, Founder &amp; CEO</p>
+              <a class="link-arrow" href="contact.html">Read case study →</a>
+            </div>
+            <div class="case-media"><img src="images/05-workflow-builder.svg" alt="Aria Labs churn-rescue workflow built in the NEXUS automation canvas" loading="lazy" width="1600" height="1000"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS GRID -->
+    <section class="section">
+      <div class="container-wide">
+        <div class="section-header center">
+          <p class="section-tag">Testimonials</p>
+          <h2 class="h-section">Don't take <span class="serif-accent gradient-text">our word for it.</span></h2>
+        </div>
+        <div class="grid-3" data-reveal-group>
+          <article class="card quote-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"Setup genuinely took one afternoon. Our old BI rollout took one quarter."</blockquote>
+            <div class="quote-person">
+              <img src="images/17-testimonial-1.svg" alt="Portrait of Sarah Kim" loading="lazy" width="600" height="600">
+              <div><strong>Sarah Kim</strong><span>Head of Product, Lumen</span></div>
+            </div>
+          </article>
+          <article class="card quote-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"The typed SDK means our events never drift from our dashboards. Ever."</blockquote>
+            <div class="quote-person">
+              <img src="images/18-testimonial-2.svg" alt="Portrait of James Walker" loading="lazy" width="600" height="600">
+              <div><strong>James Walker</strong><span>Staff Engineer, Vertex</span></div>
+            </div>
+          </article>
+          <article class="card quote-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"I stopped exporting CSVs at midnight. That alone was worth the upgrade."</blockquote>
+            <div class="quote-person">
+              <img src="images/19-testimonial-3.svg" alt="Portrait of Elena Rossi" loading="lazy" width="600" height="600">
+              <div><strong>Elena Rossi</strong><span>Founder &amp; CEO, Aria Labs</span></div>
+            </div>
+          </article>
+          <article class="card quote-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"Our CFO and our engineers finally look at the same number. Unreal."</blockquote>
+            <div class="quote-person">
+              <img src="images/18-testimonial-2.svg" alt="Portrait of Daniel Osei" loading="lazy" width="600" height="600">
+              <div><strong>Daniel Osei</strong><span>VP Engineering, Mosaic Pay</span></div>
+            </div>
+          </article>
+          <article class="card quote-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"The AI digest is the first email I actually read every morning."</blockquote>
+            <div class="quote-person">
+              <img src="images/19-testimonial-3.svg" alt="Portrait of Priya Nair" loading="lazy" width="600" height="600">
+              <div><strong>Priya Nair</strong><span>COO, Northbeam</span></div>
+            </div>
+          </article>
+          <article class="card quote-card">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>"Embedded analytics shipped to our customers in a week, not a roadmap quarter."</blockquote>
+            <div class="quote-person">
+              <img src="images/17-testimonial-1.svg" alt="Portrait of Marta Silva" loading="lazy" width="600" height="600">
+              <div><strong>Marta Silva</strong><span>CPO, Tidepool</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIDEO TESTIMONIALS -->
+    <section class="section">
+      <div class="container-wide">
+        <div class="section-header">
+          <p class="section-tag">Watch</p>
+          <h2 class="h-section">Hear it <span class="serif-accent gradient-text">first-hand.</span></h2>
+        </div>
+        <div class="grid-3" data-reveal-group>
+          <article class="card video-card">
+            <div class="thumb">
+              <img src="images/11-team-hero.svg" alt="Video: how Lumen automated exec reporting" loading="lazy" width="1600" height="900">
+              <button class="play-btn" aria-label="Play video: Lumen story">▶</button>
+            </div>
+            <h3 style="margin-top:1.5rem">Lumen: killing the Monday deck</h3>
+            <p>4:32 · Product team story</p>
+          </article>
+          <article class="card video-card">
+            <div class="thumb">
+              <img src="images/15-office-1.svg" alt="Video: Vertex on business observability" loading="lazy" width="1600" height="1000">
+              <button class="play-btn" aria-label="Play video: Vertex story">▶</button>
+            </div>
+            <h3 style="margin-top:1.5rem">Vertex: paging on revenue, not CPU</h3>
+            <p>6:18 · Engineering story</p>
+          </article>
+          <article class="card video-card">
+            <div class="thumb">
+              <img src="images/16-office-2.svg" alt="Video: Aria Labs growing NRR with AI digests" loading="lazy" width="1600" height="1000">
+              <button class="play-btn" aria-label="Play video: Aria Labs story">▶</button>
+            </div>
+            <h3 style="margin-top:1.5rem">Aria Labs: an analyst named AI</h3>
+            <p>3:47 · Founder story</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section mega-cta">
+      <div class="container-narrow">
+        <h2 class="h-page">Your team could be <span class="serif-accent gradient-text">next.</span></h2>
+        <div class="hero-cta-row">
+          <a class="btn btn-primary btn-lg" href="pricing.html" data-magnetic="0.3">Start free trial →</a>
+          <a class="btn btn-outline btn-lg" href="contact.html">Talk to sales</a>
+        </div>
+        <p class="cta-note">No credit card required · 14-day trial · Cancel anytime</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>

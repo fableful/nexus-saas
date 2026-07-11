@@ -1,0 +1,17 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.35" r="0.9"><stop offset="0" stop-color="#0e1c26"/><stop offset="1" stop-color="#0a0b0d"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="230" fill="none" stroke="#06b6d4" stroke-opacity="0.22"/>
+  <path d="M218 300 C218 190 382 190 382 300 L382 350 C382 375 218 375 218 350 Z" fill="#121820"/>
+  <circle cx="300" cy="272" r="86" fill="#191f27"/>
+  <path d="M214 272 A86 86 0 0 1 300 186" fill="none" stroke="url(#rim)" stroke-width="3"/>
+  <g stroke="#67e8f9" stroke-opacity="0.85" stroke-width="2.5" fill="none">
+    <circle cx="270" cy="276" r="18"/><circle cx="330" cy="276" r="18"/><line x1="288" y1="276" x2="312" y2="276"/>
+  </g>
+  <path d="M135 560 C135 424 465 424 465 560 L465 600 L135 600 Z" fill="#141a21"/>
+  <path d="M465 560 C465 474 385 436 300 434" fill="none" stroke="url(#rim)" stroke-width="3" opacity="0.7"/>
+  <text x="300" y="345" fill="#67e8f9" font-size="40" font-family="Georgia, serif" font-style="italic" text-anchor="middle" opacity="0.85">JW</text>
+</svg>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog — NEXUS | Product, Engineering &amp; Design Updates</title>
+  <meta name="description" content="The NEXUS blog: product announcements, engineering deep-dives, design essays and customer stories from the team building the AI analytics platform.">
+  <meta property="og:title" content="The NEXUS Blog">
+  <meta property="og:description" content="Product, engineering, design, and company updates.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/20-blog-hero.svg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%2306b6d4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='42' fill='url(%23g)'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="shared.css">
+</head>
+<body data-page="blog">
+
+  <div class="loader" aria-hidden="true">
+    <div class="loader-word"><span>N</span><span>E</span><span>X</span><span>U</span><span>S</span></div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    <div class="loader-count">0%</div>
+  </div>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <p class="section-tag" style="justify-content:center">Blog</p>
+      <h1 class="h-page">
+        <span class="reveal-line"><span>The NEXUS</span></span>
+        <span class="reveal-line"><span class="serif-accent gradient-text">Blog.</span></span>
+      </h1>
+      <p class="lead" style="margin:1.75rem auto 0" data-reveal>Product, engineering, design, and company updates — written by the people doing the work.</p>
+    </section>
+
+    <!-- FEATURED POST -->
+    <section class="section-tight">
+      <div class="container-wide">
+        <a class="featured-post" href="#" data-reveal>
+          <div class="thumb"><img src="images/20-blog-hero.svg" alt="Abstract purple and cyan flowing data lines on a dark background" width="1600" height="900"></div>
+          <div class="post-body">
+            <span class="badge badge-purple" style="align-self:flex-start">Product</span>
+            <h3>NEXUS 3.0: the analyst every company can afford</h3>
+            <p>Why we spent a year making sure our AI never invents a number — and how cited answers change what "self-serve analytics" means. The full story behind our biggest release.</p>
+            <div class="post-meta">
+              <img src="images/12-founder-ceo.svg" alt="" aria-hidden="true" width="800" height="1000">
+              <span>Amara Chen · Mar 28, 2026 · 9 min read</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- FILTERS -->
+    <section class="section-tight" style="padding-bottom:2rem">
+      <div class="container-wide">
+        <div class="filter-pills" data-filter-group="#post-grid">
+          <button class="filter-pill active" data-filter="all">All</button>
+          <button class="filter-pill" data-filter="product">Product</button>
+          <button class="filter-pill" data-filter="engineering">Engineering</button>
+          <button class="filter-pill" data-filter="design">Design</button>
+          <button class="filter-pill" data-filter="company">Company</button>
+          <button class="filter-pill" data-filter="customers">Customer stories</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- POST GRID -->
+    <section class="section-tight">
+      <div class="container-wide">
+        <div class="grid-3" id="post-grid" data-reveal-group>
+
+          <article class="post-card" data-category="engineering">
+            <a class="thumb" href="#"><img src="images/06-code-editor.svg" alt="Code editor with NEXUS SDK usage" loading="lazy" width="1600" height="1000"></a>
+            <div class="post-body">
+              <span class="badge badge-purple" style="align-self:flex-start">Engineering</span>
+              <h3><a href="#">How we made P95 queries 2.4× faster</a></h3>
+              <p>A tour of the vectorized executor rewrite: SIMD filters, partition pruning, and the benchmark that almost fooled us.</p>
+              <div class="post-meta"><img src="images/13-founder-cto.svg" alt="" aria-hidden="true" width="800" height="1000"><span>Marcus Reeve · Jun 30 · 12 min</span></div>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="design">
+            <a class="thumb" href="#"><img src="images/02-analytics-close.svg" alt="Dark-mode analytics charts" loading="lazy" width="1600" height="1000"></a>
+            <div class="post-body">
+              <span class="badge badge-pink" style="align-self:flex-start">Design</span>
+              <h3><a href="#">Charts are an interface, not an export</a></h3>
+              <p>Why we retuned every palette for 4.5:1 contrast, added keyboard nav to datapoints, and killed the 3D pie chart forever.</p>
+              <div class="post-meta"><img src="images/14-founder-design.svg" alt="" aria-hidden="true" width="800" height="1000"><span>Yuki Tanaka · Jun 22 · 7 min</span></div>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="customers">
+            <a class="thumb" href="#"><img src="images/04-kanban-board.svg" alt="Team kanban board in NEXUS" loading="lazy" width="1600" height="1000"></a>
+            <div class="post-body">
+              <span class="badge badge-cyan" style="align-self:flex-start">Customer story</span>
+              <h3><a href="#">How Vertex pages on revenue, not CPU</a></h3>
+              <p>Inside the fintech's business-observability setup: anomaly detection wired into on-call, and a 3× faster incident response.</p>
+              <div class="post-meta"><img src="images/18-testimonial-2.svg" alt="" aria-hidden="true" width="600" height="600"><span>James Walker · Jun 15 · 8 min</span></div>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="product">
+            <a class="thumb" href="#"><img src="images/03-ai-chat.svg" alt="Nexus AI chat answering a data question" loading="lazy" width="1600" height="1000"></a>
+            <div class="post-body">
+              <span class="badge badge-purple" style="align-self:flex-start">Product</span>
+              <h3><a href="#">Cited answers: how Nexus AI shows its work</a></h3>
+              <p>Every AI answer links back to tables, filters, and time ranges. Here's the retrieval architecture that makes hallucinated numbers impossible.</p>
+              <div class="post-meta"><img src="images/12-founder-ceo.svg" alt="" aria-hidden="true" width="800" height="1000"><span>Amara Chen · Jun 8 · 10 min</span></div>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="engineering">
+            <a class="thumb" href="#"><img src="images/05-workflow-builder.svg" alt="Workflow automation canvas" loading="lazy" width="1600" height="1000"></a>
+            <div class="post-body">
+              <span class="badge badge-purple" style="align-self:flex-start">Engineering</span>
+              <h3><a href="#">Replaying 30 days of history: workflow dry-runs</a></h3>
+              <p>Deterministic replay over event streams sounds simple until delays, branches, and rate limits enter the room.</p>
+              <div class="post-meta"><img src="images/13-founder-cto.svg" alt="" aria-hidden="true" width="800" height="1000"><span>Marcus Reeve · May 28 · 11 min</span></div>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="company">
+            <a class="thumb" href="#"><img src="images/11-team-hero.svg" alt="NEXUS team in the San Francisco office" loading="lazy" width="1600" height="900"></a>
+            <div class="post-body">
+              <span class="badge badge-green" style="align-self:flex-start">Company</span>
+              <h3><a href="#">68 people, three continents, one Friday ship day</a></h3>
+              <p>How we run an async-first company without drowning in docs — and why the changelog is our real all-hands.</p>
+              <div class="post-meta"><img src="images/12-founder-ceo.svg" alt="" aria-hidden="true" width="800" height="1000"><span>Amara Chen · May 20 · 6 min</span></div>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="product" data-more style="display:none">
+            <a class="thumb" href="#"><img src="images/08-mobile-app.svg" alt="NEXUS mobile app on a phone" loading="lazy" width="1200" height="1400"></a>
+            <div class="post-body">
+              <span class="badge badge-purple" style="align-self:flex-start">Product</span>
+              <h3><a href="#">Offline mode: your KPIs at 30,000 feet</a></h3>
+              <p>Designing a mobile analytics cache that's honest about staleness — banners, timestamps, and all.</p>
+              <div class="post-meta"><img src="images/14-founder-design.svg" alt="" aria-hidden="true" width="800" height="1000"><span>Yuki Tanaka · May 12 · 5 min</span></div>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="customers" data-more style="display:none">
+            <a class="thumb" href="#"><img src="images/02-analytics-close.svg" alt="Revenue dashboard with funnel" loading="lazy" width="1600" height="1000"></a>
+            <div class="post-body">
+              <span class="badge badge-cyan" style="align-self:flex-start">Customer story</span>
+              <h3><a href="#">Aria Labs: +18% NRR with an AI analyst</a></h3>
+              <p>A bootstrapped team of nine, a churn pattern hiding in onboarding step three, and the workflow that fixed it.</p>
+              <div class="post-meta"><img src="images/19-testimonial-3.svg" alt="" aria-hidden="true" width="600" height="600"><span>Elena Rossi · May 5 · 7 min</span></div>
+            </div>
+          </article>
+
+          <article class="post-card" data-category="engineering" data-more style="display:none">
+            <a class="thumb" href="#"><img src="images/09-security-dashboard.svg" alt="Security compliance dashboard" loading="lazy" width="1600" height="1000"></a>
+            <div class="post-body">
+              <span class="badge badge-purple" style="align-self:flex-start">Engineering</span>
+              <h3><a href="#">Zero-downtime key rotation at 500M events/day</a></h3>
+              <p>HSM-backed envelope encryption, 90-day rotation, and the migration that nobody noticed — which was the whole point.</p>
+              <div class="post-meta"><img src="images/13-founder-cto.svg" alt="" aria-hidden="true" width="800" height="1000"><span>Marcus Reeve · Apr 24 · 9 min</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="center mt-4">
+          <button class="btn btn-outline btn-lg" id="load-more" type="button">Load more posts</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="section mega-cta">
+      <div class="container-narrow">
+        <h2 class="h-section">Get the latest <span class="serif-accent gradient-text">posts.</span></h2>
+        <p class="lead" style="margin:1.25rem auto 0">One email a month. Real engineering, no growth-hack listicles.</p>
+        <form class="newsletter" data-fake-form style="margin:2.5rem auto 0;max-width:420px">
+          <label for="blog-email" style="position:absolute;left:-9999px">Email address</label>
+          <input id="blog-email" type="email" placeholder="you@company.com" required>
+          <button type="submit">Subscribe</button>
+        </form>
+        <p class="form-success" style="max-width:420px;margin:1rem auto 0">You're subscribed! (Demo form — no data was sent.)</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+  <script src="shared.js"></script>
+</body>
+</html>
