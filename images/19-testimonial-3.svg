@@ -1,0 +1,16 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.35" r="0.9"><stop offset="0" stop-color="#241021"/><stop offset="1" stop-color="#0c0a0c"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="230" fill="none" stroke="#ec4899" stroke-opacity="0.22"/>
+  <circle cx="300" cy="255" r="90" fill="#1c161c"/>
+  <path d="M210 255 A90 90 0 0 1 300 165" fill="none" stroke="url(#rim)" stroke-width="3"/>
+  <path d="M212 260 C200 150 400 150 388 260 C398 300 380 330 372 336 L372 250 C372 190 228 190 228 250 L228 336 C220 330 202 300 212 260 Z" fill="#0f0c0f"/>
+  <circle cx="212" cy="292" r="6" fill="#f472b6"/>
+  <circle cx="388" cy="292" r="6" fill="#f472b6"/>
+  <path d="M132 560 C132 420 468 420 468 560 L468 600 L132 600 Z" fill="#17131a"/>
+  <path d="M468 560 C468 468 382 430 300 428" fill="none" stroke="url(#rim)" stroke-width="3" opacity="0.7"/>
+  <text x="300" y="330" fill="#f9a8d4" font-size="42" font-family="Georgia, serif" font-style="italic" text-anchor="middle" opacity="0.9">ER</text>
+</svg>

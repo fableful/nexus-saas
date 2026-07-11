@@ -1,0 +1,27 @@
+<svg viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.35" r="0.9"><stop offset="0" stop-color="#0d1b26"/><stop offset="1" stop-color="#090a0d"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#06b6d4" stop-opacity="0.3"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="430" r="330" fill="url(#halo)"/>
+  <circle cx="400" cy="430" r="270" fill="none" stroke="#22d3ee" stroke-opacity="0.22"/>
+  <circle cx="400" cy="430" r="310" fill="none" stroke="#8b5cf6" stroke-opacity="0.12"/>
+
+  <!-- figure with hood -->
+  <path d="M290 400 C290 260 510 260 510 400 L510 470 C510 500 290 500 290 470 Z" fill="#12131a"/>
+  <circle cx="400" cy="370" r="96" fill="#181920"/>
+  <path d="M400 274 A96 96 0 0 1 496 370" fill="none" stroke="url(#rim)" stroke-width="3" opacity="0.9"/>
+  <!-- glasses -->
+  <g stroke="#67e8f9" stroke-opacity="0.85" stroke-width="2.5" fill="none">
+    <circle cx="366" cy="372" r="21"/><circle cx="434" cy="372" r="21"/><line x1="387" y1="372" x2="413" y2="372"/>
+  </g>
+  <!-- hood + shoulders, arms crossed hint -->
+  <path d="M190 790 C190 600 610 600 610 790 L610 860 L190 860 Z" fill="#14151b"/>
+  <path d="M610 790 C610 680 500 620 400 616" fill="none" stroke="url(#rim)" stroke-width="3" opacity="0.65"/>
+  <path d="M250 730 C330 700 470 700 550 730" fill="none" stroke="#2a2b33" stroke-width="10" stroke-linecap="round"/>
+
+  <text x="400" y="930" fill="#67e8f9" font-size="30" font-style="italic" text-anchor="middle" opacity="0.85">M. Reeve</text>
+  <text x="400" y="962" fill="#71717a" font-size="13" font-family="Segoe UI, Inter, sans-serif" letter-spacing="4" text-anchor="middle">CO-FOUNDER · CTO</text>
+</svg>

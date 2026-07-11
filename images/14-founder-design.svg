@@ -1,0 +1,31 @@
+<svg viewBox="0 0 800 1000" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, 'Times New Roman', serif">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.35" r="0.9"><stop offset="0" stop-color="#26101e"/><stop offset="1" stop-color="#0b090c"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#a78bfa"/></linearGradient>
+    <radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#ec4899" stop-opacity="0.28"/><stop offset="1" stop-color="#ec4899" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="430" r="330" fill="url(#halo)"/>
+  <circle cx="400" cy="430" r="270" fill="none" stroke="#ec4899" stroke-opacity="0.22"/>
+  <circle cx="400" cy="430" r="310" fill="none" stroke="#a78bfa" stroke-opacity="0.14"/>
+
+  <!-- mood board hints -->
+  <rect x="90" y="150" width="90" height="70" rx="8" fill="#f472b6" opacity="0.12" transform="rotate(-8 135 185)"/>
+  <rect x="620" y="190" width="100" height="76" rx="8" fill="#a78bfa" opacity="0.12" transform="rotate(6 670 228)"/>
+  <rect x="640" y="640" width="84" height="64" rx="8" fill="#22d3ee" opacity="0.1" transform="rotate(-5 682 672)"/>
+
+  <!-- figure -->
+  <circle cx="400" cy="360" r="104" fill="#1a161c"/>
+  <path d="M296 360 A104 104 0 0 1 400 256" fill="none" stroke="url(#rim)" stroke-width="3" opacity="0.9"/>
+  <!-- bob haircut hint -->
+  <path d="M304 340 C304 240 496 240 496 340 L496 300 C496 250 304 250 304 300 Z" fill="#0e0c10"/>
+  <!-- earrings -->
+  <circle cx="306" cy="404" r="7" fill="#f472b6"/>
+  <circle cx="494" cy="404" r="7" fill="#22d3ee"/>
+  <!-- shoulders -->
+  <path d="M200 790 C200 606 600 606 600 790 L600 860 L200 860 Z" fill="#e9e6ea" opacity="0.1"/>
+  <path d="M200 790 C200 606 600 606 600 790" fill="none" stroke="url(#rim)" stroke-width="3" opacity="0.7"/>
+
+  <text x="400" y="930" fill="#f472b6" font-size="30" font-style="italic" text-anchor="middle" opacity="0.85">Y. Tanaka</text>
+  <text x="400" y="962" fill="#71717a" font-size="13" font-family="Segoe UI, Inter, sans-serif" letter-spacing="4" text-anchor="middle">HEAD OF DESIGN</text>
+</svg>

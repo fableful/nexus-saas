@@ -1,0 +1,14 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="0.5" cy="0.35" r="0.9"><stop offset="0" stop-color="#1c1233"/><stop offset="1" stop-color="#0b0a0f"/></radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#bg)"/>
+  <circle cx="300" cy="300" r="230" fill="none" stroke="#8b5cf6" stroke-opacity="0.25"/>
+  <circle cx="300" cy="255" r="92" fill="#191a22"/>
+  <path d="M300 163 A92 92 0 0 1 392 255" fill="none" stroke="url(#rim)" stroke-width="3"/>
+  <path d="M215 240 C215 150 385 150 385 240 L385 210 C385 165 215 165 215 210 Z" fill="#0e0d12"/>
+  <path d="M130 560 C130 420 470 420 470 560 L470 600 L130 600 Z" fill="#16171e"/>
+  <path d="M470 560 C470 470 380 432 300 430" fill="none" stroke="url(#rim)" stroke-width="3" opacity="0.7"/>
+  <text x="300" y="330" fill="#c4b5fd" font-size="44" font-family="Georgia, serif" font-style="italic" text-anchor="middle" opacity="0.9">SK</text>
+</svg>

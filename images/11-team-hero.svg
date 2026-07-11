@@ -1,0 +1,72 @@
+<svg viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0b10"/><stop offset="1" stop-color="#08090a"/></linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.14"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.85"/><stop offset="1" stop-color="#06b6d4" stop-opacity="0.7"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+    <radialGradient id="amb" cx="0.5" cy="0.3" r="0.8"><stop offset="0" stop-color="#8b5cf6" stop-opacity="0.2"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <rect width="1600" height="900" fill="url(#amb)"/>
+
+  <!-- window light beams -->
+  <polygon points="200,0 420,0 300,900 80,900" fill="url(#beam)"/>
+  <polygon points="700,0 900,0 800,900 600,900" fill="url(#beam)"/>
+  <polygon points="1250,0 1440,0 1360,900 1170,900" fill="url(#beam)"/>
+
+  <!-- floor line -->
+  <line x1="0" y1="700" x2="1600" y2="700" stroke="#1c1d23"/>
+  <g stroke="#141519"><line x1="0" y1="760" x2="1600" y2="760"/><line x1="0" y1="830" x2="1600" y2="830"/></g>
+
+  <!-- desks with monitors and people silhouettes -->
+  <g>
+    <!-- desk 1 -->
+    <rect x="140" y="560" width="360" height="14" rx="7" fill="#1d1e24"/>
+    <rect x="200" y="440" width="150" height="96" rx="8" fill="#101115" stroke="#26272e"/>
+    <rect x="208" y="448" width="134" height="80" rx="5" fill="url(#screen)" opacity="0.9"/>
+    <rect x="264" y="536" width="20" height="24" fill="#101115"/>
+    <!-- person -->
+    <circle cx="430" cy="470" r="34" fill="#141519" stroke="url(#rim)" stroke-opacity="0.7" stroke-width="2"/>
+    <path d="M370 640 C370 560 490 560 490 640 L490 700 L370 700 Z" fill="#141519" stroke="url(#rim)" stroke-opacity="0.4" stroke-width="2"/>
+  </g>
+  <g>
+    <!-- desk 2 -->
+    <rect x="620" y="580" width="380" height="14" rx="7" fill="#1d1e24"/>
+    <rect x="660" y="450" width="160" height="104" rx="8" fill="#101115" stroke="#26272e"/>
+    <rect x="668" y="458" width="144" height="88" rx="5" fill="url(#screen)" opacity="0.75"/>
+    <rect x="730" y="554" width="20" height="26" fill="#101115"/>
+    <circle cx="900" cy="480" r="36" fill="#17181d" stroke="url(#rim)" stroke-opacity="0.75" stroke-width="2"/>
+    <path d="M836 660 C836 574 964 574 964 660 L964 700 L836 700 Z" fill="#17181d" stroke="url(#rim)" stroke-opacity="0.4" stroke-width="2"/>
+    <!-- second person, pair programming -->
+    <circle cx="1010" cy="500" r="30" fill="#121317" stroke="#8b5cf6" stroke-opacity="0.5" stroke-width="2"/>
+    <path d="M956 660 C956 590 1064 590 1064 660 L1064 700 L956 700 Z" fill="#121317" stroke="#8b5cf6" stroke-opacity="0.3" stroke-width="2"/>
+  </g>
+  <g>
+    <!-- desk 3 -->
+    <rect x="1150" y="565" width="340" height="14" rx="7" fill="#1d1e24"/>
+    <rect x="1200" y="445" width="150" height="96" rx="8" fill="#101115" stroke="#26272e"/>
+    <rect x="1208" y="453" width="134" height="80" rx="5" fill="url(#screen)" opacity="0.85"/>
+    <rect x="1264" y="541" width="20" height="24" fill="#101115"/>
+    <circle cx="1430" cy="475" r="33" fill="#15161b" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M1372 645 C1372 565 1488 565 1488 645 L1488 700 L1372 700 Z" fill="#15161b" stroke="#22d3ee" stroke-opacity="0.35" stroke-width="2"/>
+  </g>
+
+  <!-- plants -->
+  <g fill="#0f1712" stroke="#1d3326">
+    <circle cx="80" cy="640" r="34"/><circle cx="108" cy="614" r="26"/><circle cx="56" cy="606" r="22"/>
+  </g>
+  <rect x="62" y="668" width="40" height="42" rx="6" fill="#17181d"/>
+  <g fill="#0f1712" stroke="#1d3326">
+    <circle cx="1120" cy="620" r="28"/><circle cx="1144" cy="600" r="20"/>
+  </g>
+  <rect x="1104" y="646" width="34" height="38" rx="6" fill="#17181d"/>
+
+  <!-- hanging lights -->
+  <g stroke="#26272e"><line x1="400" y1="0" x2="400" y2="150"/><line x1="800" y1="0" x2="800" y2="120"/><line x1="1240" y1="0" x2="1240" y2="160"/></g>
+  <circle cx="400" cy="164" r="14" fill="#f5e6c8" opacity="0.9"/>
+  <circle cx="800" cy="134" r="14" fill="#f5e6c8" opacity="0.9"/>
+  <circle cx="1240" cy="174" r="14" fill="#f5e6c8" opacity="0.9"/>
+  <circle cx="400" cy="164" r="40" fill="#f5e6c8" opacity="0.08"/>
+  <circle cx="800" cy="134" r="40" fill="#f5e6c8" opacity="0.08"/>
+  <circle cx="1240" cy="174" r="40" fill="#f5e6c8" opacity="0.08"/>
+</svg>
